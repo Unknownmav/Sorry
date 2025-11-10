@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I'm Sorry ❤️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+:root {
+  /* Primitive Color Tokens */
+  --color-white: rgba(255, 255, 255, 1);
+  --color-black: rgba(0, 0, 0, 1);
+  --color-cream-50: rgba(252, 252, 249, 1);
+  --color-cream-100: rgba(255, 255, 253, 1);
+  --color-gray-200: rgba(245, 245, 245, 1);
+  --color-gray-300: rgba(167, 169, 169, 1);
+  --color-gray-400: rgba(119, 124, 124, 1);
+  --color-slate-500: rgba(98, 108, 113, 1);
+  --color-brown-600: rgba(94, 82, 64, 1);
+  --color-charcoal-700: rgba(31, 33, 33, 1);
+  --color-charcoal-800: rgba(38, 40, 40, 1);
+  --color-slate-900: rgba(19, 52, 59, 1);
+  --color-teal-300: rgba(50, 184, 198, 1);
+  --color-teal-400: rgba(45, 166, 178, 1);
+  --color-teal-500: rgba(33, 128, 141, 1);
+  --color-teal-600: rgba(29, 116, 128, 1);
+  --color-teal-700: rgba(26, 104, 115, 1);
+  --color-teal-800: rgba(41, 150, 161, 1);
+  --color-red-400: rgba(255, 84, 89, 1);
+  --color-red-500: rgba(192, 21, 47, 1);
+  --color-orange-400: rgba(230, 129, 97, 1);
+  --color-orange-500: rgba(168, 75, 47, 1);
+
+  /* Custom romantic colors */
+  --color-romantic-pink: rgba(255, 182, 193, 1);
+  --color-romantic-rose: rgba(255, 105, 180, 1);
+  --color-romantic-lavender: rgba(230, 190, 255, 1);
+  --color-romantic-purple: rgba(186, 135, 255, 1);
+  
+  /* Typography */
+  --font-family-base: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-family-script: "Dancing Script", cursive;
+  --font-size-xs: 11px;
+  --font-size-sm: 12px;
+  --font-size-base: 14px;
+  --font-size-md: 14px;
+  --font-size-lg: 16px;
+  --font-size-xl: 18px;
+  --font-size-2xl: 20px;
+  --font-size-3xl: 24px;
+  --font-size-4xl: 30px;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 550;
+  --font-weight-bold: 600;
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --letter-spacing-tight: -0.01em;
+
+  /* Spacing */
+  --space-0: 0;
+  --space-1: 1px;
+  --space-2: 2px;
+  --space-4: 4px;
+  --space-6: 6px;
+  --space-8: 8px;
+  --space-10: 10px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-base: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.02);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.04), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.04), 0 4px 6px -2px rgba(0, 0, 0, 0.02);
+
+  /* Animation */
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --ease-standard: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: var(--font-size-base);
+}
+
+body {
+  font-family: var(--font-family-base);
+  line-height: var(--line-height-normal);
+  color: #333;
+  background: linear-gradient(135deg, #fff5f7 0%, #ffeef3 50%, #ffe8f0 100%);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Hero Section */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: var(--space-24);
+  position: relative;
+  background: linear-gradient(135deg, #ffb3d9 0%, #ffc9e3 50%, #ffd5eb 100%);
+}
+
+.hero-content {
+  z-index: 2;
+  animation: fadeInUp 1s ease-out;
+}
+
+.hero-heart {
+  font-size: 80px;
+  animation: heartbeat 2s ease-in-out infinite;
+  margin-bottom: var(--space-20);
+  filter: drop-shadow(0 4px 12px rgba(255, 105, 180, 0.3));
+}
+
+.hero h1 {
+  font-family: var(--font-family-script);
+  font-size: 56px;
+  color: #d63384;
+  margin-bottom: var(--space-16);
+  font-weight: 700;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.hero p {
+  font-size: 18px;
+  color: #6d3d5c;
+  font-weight: var(--font-weight-normal);
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 30px;
+  animation: bounce 2s ease-in-out infinite;
+  font-size: 32px;
+  color: #d63384;
+  opacity: 0.7;
+}
+
+/* Main Apology Section */
+.apology-section {
+  padding: 60px var(--space-24);
+  max-width: 800px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 8px 32px rgba(214, 51, 132, 0.1);
+  margin-top: -40px;
+  position: relative;
+  z-index: 3;
+  animation: fadeIn 1s ease-out 0.3s both;
+}
+
+.section-title {
+  font-family: var(--font-family-script);
+  font-size: 42px;
+  color: #d63384;
+  text-align: center;
+  margin-bottom: var(--space-32);
+  font-weight: 700;
+}
+
+.apology-text {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: var(--space-24);
+  text-align: left;
+}
+
+/* Qualities Section */
+.qualities-section {
+  padding: 60px var(--space-24);
+  background: linear-gradient(135deg, #ffeef3 0%, #fff5f7 100%);
+}
+
+.qualities-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.quality-card {
+  background: var(--color-white);
+  padding: var(--space-24);
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--space-20);
+  box-shadow: 0 4px 16px rgba(214, 51, 132, 0.08);
+  position: relative;
+  padding-left: 60px;
+  opacity: 0;
+  transform: translateX(-30px);
+  transition: all 0.5s ease;
+}
+
+.quality-card.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.quality-icon {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 28px;
+  color: #ff69b4;
+}
+
+.quality-title {
+  font-size: 20px;
+  color: #d63384;
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--space-8);
+}
+
+.quality-text {
+  font-size: 15px;
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Promises Section */
+.promises-section {
+  padding: 60px var(--space-24);
+  background: linear-gradient(135deg, #e6b3ff 0%, #f0c9ff 50%, #f5d5ff 100%);
+}
+
+.promises-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.promise-item {
+  background: rgba(255, 255, 255, 0.95);
+  padding: var(--space-20);
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--space-16);
+  display: flex;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(186, 135, 255, 0.15);
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.5s ease;
+}
+
+.promise-item.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.promise-icon {
+  font-size: 24px;
+  margin-right: var(--space-16);
+  min-width: 30px;
+}
+
+.promise-text {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Interactive Button Section */
+.interactive-section {
+  padding: 80px var(--space-24);
+  background: linear-gradient(135deg, #fff5f7 0%, #ffffff 100%);
+  text-align: center;
+}
+
+.reveal-button {
+  background: linear-gradient(135deg, #ff69b4 0%, #d63384 100%);
+  color: var(--color-white);
+  padding: 18px 48px;
+  border: none;
+  border-radius: var(--radius-full);
+  font-size: 18px;
+  font-weight: var(--font-weight-semibold);
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(214, 51, 132, 0.3);
+  transition: all 0.3s ease;
+  font-family: var(--font-family-base);
+  min-height: 56px;
+  min-width: 200px;
+}
+
+.reveal-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(214, 51, 132, 0.4);
+}
+
+.reveal-button:active {
+  transform: translateY(0);
+}
+
+.hidden-message {
+  max-width: 700px;
+  margin: var(--space-32) auto 0;
+  padding: var(--space-32);
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 8px 32px rgba(214, 51, 132, 0.15);
+  font-size: 18px;
+  line-height: 1.8;
+  color: #555;
+  opacity: 0;
+  transform: scale(0.9);
+  transition: all 0.5s ease;
+  max-height: 0;
+  overflow: hidden;
+}
+
+.hidden-message.revealed {
+  opacity: 1;
+  transform: scale(1);
+  max-height: 500px;
+}
+
+/* Closing Section */
+.closing-section {
+  padding: 80px var(--space-24);
+  text-align: center;
+  background: linear-gradient(135deg, #ffb3d9 0%, #ffc9e3 50%, #ffd5eb 100%);
+  position: relative;
+}
+
+.closing-heart {
+  font-size: 60px;
+  margin-bottom: var(--space-20);
+  animation: heartbeat 2s ease-in-out infinite;
+}
+
+.closing-title {
+  font-family: var(--font-family-script);
+  font-size: 48px;
+  color: #d63384;
+  margin-bottom: var(--space-16);
+  font-weight: 700;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.closing-subtitle {
+  font-size: 18px;
+  color: #6d3d5c;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Floating Hearts */
+.floating-hearts {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.floating-heart {
+  position: absolute;
+  font-size: 20px;
+  opacity: 0;
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Animations */
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  10%, 30% { transform: scale(1.1); }
+  20%, 40% { transform: scale(1); }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(100vh) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.6;
+  }
+  90% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateY(-100px) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* Mobile Optimizations */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 48px;
+  }
+  
+  .hero p {
+    font-size: 16px;
+  }
+  
+  .section-title {
+    font-size: 36px;
+  }
+  
+  .apology-section {
+    padding: 40px var(--space-20);
+    margin-top: -30px;
+  }
+  
+  .qualities-section,
+  .promises-section,
+  .interactive-section,
+  .closing-section {
+    padding: 40px var(--space-20);
+  }
+  
+  .quality-card {
+    padding: var(--space-20);
+    padding-left: 55px;
+  }
+  
+  .quality-icon {
+    left: 15px;
+    font-size: 24px;
+  }
+  
+  .closing-title {
+    font-size: 38px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 40px;
+  }
+  
+  .hero-heart {
+    font-size: 60px;
+  }
+  
+  .section-title {
+    font-size: 32px;
+  }
+  
+  .apology-text {
+    font-size: 16px;
+  }
+  
+  .reveal-button {
+    padding: 16px 36px;
+    font-size: 16px;
+  }
+  
+  .closing-title {
+    font-size: 32px;
+  }
+}
+    </style>
+</head>
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="floating-hearts" id="floatingHearts"></div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-heart">💕</div>
+            <h1>I'm Sorry</h1>
+            <p>I know I messed up, and I want to make things right</p>
+        </div>
+        <div class="scroll-indicator">↓</div>
+    </section>
+
+    <!-- Main Apology Section -->
+    <section class="apology-section">
+        <h2 class="section-title">From My Heart</h2>
+        <p class="apology-text">
+            I want you to know how truly sorry I am. I've had time to think about what happened, 
+            and I realize now how my actions hurt you. You deserve so much better than how I treated you, 
+            and I take full responsibility for my mistakes.
+        </p>
+        <p class="apology-text">
+            There's no excuse for what I did. I let you down when you needed me to be there for you, 
+            and I can't express how much I regret that. You mean the world to me, and the thought of 
+            causing you pain breaks my heart.
+        </p>
+        <p class="apology-text">
+            I'm asking for your forgiveness, not because I deserve it, but because I want the chance 
+            to show you that I can be better. I promise to learn from this and never make the same mistake again.
+        </p>
+    </section>
+
+    <!-- Why You're Special Section -->
+    <section class="qualities-section">
+        <div class="qualities-container">
+            <h2 class="section-title">Why You're So Special</h2>
+            
+            <div class="quality-card">
+                <div class="quality-icon">😊</div>
+                <div>
+                    <h3 class="quality-title">Your Beautiful Smile</h3>
+                    <p class="quality-text">Your smile lights up my entire world and makes even the darkest days brighter</p>
+                </div>
+            </div>
+
+            <div class="quality-card">
+                <div class="quality-icon">💖</div>
+                <div>
+                    <h3 class="quality-title">Your Kind Heart</h3>
+                    <p class="quality-text">The way you care for others and show compassion is truly inspiring</p>
+                </div>
+            </div>
+
+            <div class="quality-card">
+                <div class="quality-icon">💪</div>
+                <div>
+                    <h3 class="quality-title">Your Strength</h3>
+                    <p class="quality-text">You face every challenge with courage and grace that amazes me every day</p>
+                </div>
+            </div>
+
+            <div class="quality-card">
+                <div class="quality-icon">🧠</div>
+                <div>
+                    <h3 class="quality-title">Your Intelligence</h3>
+                    <p class="quality-text">Your mind is beautiful, and I love our deep conversations</p>
+                </div>
+            </div>
+
+            <div class="quality-card">
+                <div class="quality-icon">😄</div>
+                <div>
+                    <h3 class="quality-title">Your Sense of Humor</h3>
+                    <p class="quality-text">You make me laugh like nobody else can, and your joy is contagious</p>
+                </div>
+            </div>
+
+            <div class="quality-card">
+                <div class="quality-icon">🤝</div>
+                <div>
+                    <h3 class="quality-title">Your Support</h3>
+                    <p class="quality-text">You've always been there for me, and I want to be that person for you too</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promises Section -->
+    <section class="promises-section">
+        <div class="promises-container">
+            <h2 class="section-title">My Promises to You</h2>
+            
+            <div class="promise-item">
+                <div class="promise-icon">👂</div>
+                <p class="promise-text">I promise to listen better and truly hear what you're saying</p>
+            </div>
+
+            <div class="promise-item">
+                <div class="promise-icon">💭</div>
+                <p class="promise-text">I promise to be more thoughtful and considerate of your feelings</p>
+            </div>
+
+            <div class="promise-item">
+                <div class="promise-icon">💬</div>
+                <p class="promise-text">I promise to communicate openly and honestly with you</p>
+            </div>
+
+            <div class="promise-item">
+                <div class="promise-icon">💝</div>
+                <p class="promise-text">I promise to show you every day how much you mean to me</p>
+            </div>
+
+            <div class="promise-item">
+                <div class="promise-icon">✨</div>
+                <p class="promise-text">I promise to work on myself and be the partner you deserve</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Section -->
+    <section class="interactive-section">
+        <h2 class="section-title">One More Thing...</h2>
+        <button class="reveal-button" id="revealButton">Click to see how much I love you 💕</button>
+        <div class="hidden-message" id="hiddenMessage">
+            Every moment with you is precious to me. You make me want to be a better person. 
+            I love you more than words can express, and I'm grateful for every day I get to spend with you. 
+            Please forgive me, and let me show you how much you mean to me. ❤️
+        </div>
+    </section>
+
+    <!-- Closing Section -->
+    <section class="closing-section">
+        <div class="closing-heart">❤️</div>
+        <h2 class="closing-title">I Love You More Than You Know</h2>
+        <p class="closing-subtitle">Thank you for taking the time to read this. You mean everything to me. ❤️</p>
+    </section>
+
+    <script>
+        // Floating hearts animation
+        function createFloatingHeart() {
+            const heartsContainer = document.getElementById('floatingHearts');
+            const heart = document.createElement('div');
+            heart.className = 'floating-heart';
+            heart.innerHTML = '💗';
+            heart.style.left = Math.random() * 100 + '%';
+            heart.style.animationDelay = Math.random() * 2 + 's';
+            heart.style.animationDuration = (Math.random() * 3 + 4) + 's';
+            heartsContainer.appendChild(heart);
+            
+            setTimeout(() => {
+                heart.remove();
+            }, 8000);
+        }
+
+        // Create floating hearts periodically
+        setInterval(createFloatingHeart, 800);
+
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.2,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        // Observe quality cards
+        document.querySelectorAll('.quality-card').forEach((card, index) => {
+            card.style.transitionDelay = (index * 0.1) + 's';
+            observer.observe(card);
+        });
+
+        // Observe promise items
+        document.querySelectorAll('.promise-item').forEach((item, index) => {
+            item.style.transitionDelay = (index * 0.1) + 's';
+            observer.observe(item);
+        });
+
+        // Reveal button functionality
+        const revealButton = document.getElementById('revealButton');
+        const hiddenMessage = document.getElementById('hiddenMessage');
+        let isRevealed = false;
+
+        revealButton.addEventListener('click', () => {
+            if (!isRevealed) {
+                hiddenMessage.classList.add('revealed');
+                revealButton.textContent = 'You mean everything to me 💕';
+                isRevealed = true;
+                
+                // Create burst of hearts
+                for (let i = 0; i < 10; i++) {
+                    setTimeout(() => createFloatingHeart(), i * 100);
+                }
+            }
+        });
+
+        // Smooth scroll for scroll indicator
+        document.querySelector('.scroll-indicator').addEventListener('click', () => {
+            document.querySelector('.apology-section').scrollIntoView({ behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
